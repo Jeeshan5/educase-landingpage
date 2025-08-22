@@ -3,11 +3,8 @@ import React from 'react';
 const WelcomeScreen = ({ onCreateAccount, onLogin }) => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center p-5">
-      {/* Exit Hint */}
-      <div className="absolute top-5 right-5 bg-black bg-opacity-70 text-white px-3 py-2 rounded-lg text-sm flex items-center gap-2">
-        <span>To exit full screen, press and hold</span>
-        <kbd className="bg-gray-800 px-2 py-1 rounded text-xs font-mono">Esc</kbd>
-      </div>
+     
+      
       
       {/* Main Content */}
       <div className="bg-white bg-opacity-95 backdrop-blur-lg rounded-3xl p-12 text-center max-w-md w-full shadow-2xl">
